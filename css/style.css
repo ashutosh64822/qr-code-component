@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+::root{
+    --background-color:#D5E1EF;
+}
+
+body{
+    background-color: var(--background-color);
+}
